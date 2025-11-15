@@ -1,0 +1,48 @@
+name: duekku
+description: A simple savings app
+publish_to: "none"
+version: 0.0.1
+
+environment:
+  sdk: "^3.9.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.2.1
+  provider: ^6.0.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  fl_chart: ^0.68.0
+  shared_preferences: ^2.1.1
+  uuid: ^3.0.6
+  intl: ^0.18.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.7
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo-duek-ku-tok-removebg.png
+    - assets/images/logo-duek-ku-removebg.png
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo-duek-ku-tok-removebg.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/logo-duek-ku-tok-removebg.png"
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/logo-duek-ku-tok-removebg.png
+  branding: assets/images/logo-duek-ku-tok-removebg.png
